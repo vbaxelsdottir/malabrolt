@@ -1,0 +1,418 @@
+{
+  "sentence": "Hún kemur öðru hverju í heimsókn.",
+  "lemma": "koma",
+  "tokens": [
+    {
+      "word": "Hún",
+      "lemma": "hún",
+      "features": {
+        "fall": "nefnifall",
+        "kyn": "kvenkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "kemur",
+      "lemma": "koma",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "öðru",
+      "lemma": "annar",
+      "features": {
+        "fall": "þágufall",
+        "kyn": "hvorugkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "óákveðið fornafn"
+      }
+    },
+    {
+      "word": "hverju",
+      "lemma": "hver",
+      "features": {
+        "fall": "þágufall",
+        "kyn": "hvorugkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "óákveðið fornafn"
+      }
+    },
+    {
+      "word": "í",
+      "lemma": "í",
+      "features": {
+        "fallstjórn": "stýrir falli",
+        "orðflokkur": "atviksorð"
+      }
+    },
+    {
+      "word": "heimsókn",
+      "lemma": "heimsókn",
+      "features": {
+        "fall": "þolfall",
+        "kyn": "kvenkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "koma",
+    "guid": "243124e0f0d5f5c5aaec1952540026bc",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "kom komum komið sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "koma"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "kem"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "kemur"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "kemur"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "komum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "komið"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "koma"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "kom"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "komst"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "kom"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "komum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "komuð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "komu"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "komi"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "komir"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "komi"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "komum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "komið"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "komi"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "kæmi"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "kæmir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "kæmi"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "kæmum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "kæmuð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "kæmu"
+      },
+      {
+        "g": "MM-NH",
+        "b": "komast"
+      },
+      {
+        "g": "MM-FH-NT-1P-ET",
+        "b": "kemst"
+      },
+      {
+        "g": "MM-FH-NT-2P-ET",
+        "b": "kemst"
+      },
+      {
+        "g": "MM-FH-NT-3P-ET",
+        "b": "kemst"
+      },
+      {
+        "g": "MM-FH-NT-1P-FT",
+        "b": "komumst"
+      },
+      {
+        "g": "MM-FH-NT-2P-FT",
+        "b": "komist"
+      },
+      {
+        "g": "MM-FH-NT-3P-FT",
+        "b": "komast"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-ET",
+        "b": "komst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-ET",
+        "b": "komst"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-ET",
+        "b": "komst"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-FT",
+        "b": "komumst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-FT",
+        "b": "komust"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-FT",
+        "b": "komust"
+      },
+      {
+        "g": "MM-VH-NT-1P-ET",
+        "b": "komist"
+      },
+      {
+        "g": "MM-VH-NT-2P-ET",
+        "b": "komist"
+      },
+      {
+        "g": "MM-VH-NT-3P-ET",
+        "b": "komist"
+      },
+      {
+        "g": "MM-VH-NT-1P-FT",
+        "b": "komumst"
+      },
+      {
+        "g": "MM-VH-NT-2P-FT",
+        "b": "komist"
+      },
+      {
+        "g": "MM-VH-NT-3P-FT",
+        "b": "komist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-ET",
+        "b": "kæmist"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-ET",
+        "b": "kæmist"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-ET",
+        "b": "kæmist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-FT",
+        "b": "kæmumst"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-FT",
+        "b": "kæmust"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-FT",
+        "b": "kæmust"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "kom"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "komdu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "komið"
+      },
+      {
+        "g": "LHNT",
+        "b": "komandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "komið"
+      },
+      {
+        "g": "MM-SAGNB",
+        "b": "komist"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFET",
+        "b": "kominn"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFET",
+        "b": "kominn"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFET",
+        "b": "komnum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFET",
+        "b": "komins"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFFT",
+        "b": "komnir"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFFT",
+        "b": "komna"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFFT",
+        "b": "komnum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFFT",
+        "b": "kominna"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFET",
+        "b": "komin"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFET",
+        "b": "komna"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFET",
+        "b": "kominni"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFET",
+        "b": "kominnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFFT",
+        "b": "komnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFFT",
+        "b": "komnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFFT",
+        "b": "komnum"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFFT",
+        "b": "kominna"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFET",
+        "b": "komið"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFET",
+        "b": "komið"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFET",
+        "b": "komnu"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFET",
+        "b": "komins"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFFT",
+        "b": "komin"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFFT",
+        "b": "komin"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFFT",
+        "b": "komnum"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFFT",
+        "b": "kominna"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:35:56.537Z",
+  "cached": false
+}

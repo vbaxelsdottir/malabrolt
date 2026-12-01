@@ -1,0 +1,105 @@
+{
+  "checked_at": "2026-12-01T17:35:11.650835+00:00",
+  "server": "https://github.com/mideind/icelandic-morphology-mcp",
+  "commit": "7277947405f7ffd90c0de3465a5d76fd73b84188",
+  "transport": "stdio",
+  "calls": [
+    {
+      "tool": "get_variant",
+      "arguments": {
+        "word": "hanga",
+        "word_class": "so",
+        "target_form": [
+          "GM",
+          "FH",
+          "NT",
+          "3P",
+          "ET"
+        ]
+      },
+      "result": {
+        "meta": null,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"variants\": [\n    {\n      \"inflection_form\": \"hangir\",\n      \"grammatical_tag\": \"GM-FH-NT-3P-ET\",\n      \"lemma\": \"hanga\"\n    }\n  ]\n}",
+            "annotations": null,
+            "meta": null
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "get_variant",
+      "arguments": {
+        "word": "hlakka",
+        "word_class": "so",
+        "target_form": [
+          "GM",
+          "FH",
+          "NT",
+          "1P",
+          "ET"
+        ]
+      },
+      "result": {
+        "meta": null,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"variants\": [\n    {\n      \"inflection_form\": \"hlakka\",\n      \"grammatical_tag\": \"GM-FH-NT-1P-ET\",\n      \"lemma\": \"hlakka\"\n    }\n  ]\n}",
+            "annotations": null,
+            "meta": null
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "lookup_word",
+      "arguments": {
+        "word": "hlökkum"
+      },
+      "result": {
+        "meta": null,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"found\": true,\n  \"search_key\": \"hlökkum\",\n  \"entries\": [\n    {\n      \"lemma\": \"hlakka\",\n      \"word_class\": \"so\",\n      \"domain\": \"alm\",\n      \"inflection_form\": \"hlökkum\",\n      \"grammatical_tag\": \"GM-FH-NT-1P-FT\"\n    },\n    {\n      \"lemma\": \"hlakka\",\n      \"word_class\": \"so\",\n      \"domain\": \"alm\",\n      \"inflection_form\": \"hlökkum\",\n      \"grammatical_tag\": \"GM-VH-NT-1P-FT\"\n    }\n  ]\n}",
+            "annotations": null,
+            "meta": null
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "tool": "get_lemma",
+      "arguments": {
+        "word": "hangir"
+      },
+      "result": {
+        "meta": null,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"lemmas\": [\n    {\n      \"lemma\": \"hanga\",\n      \"word_class\": \"so\"\n    }\n  ]\n}",
+            "annotations": null,
+            "meta": null
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    }
+  ],
+  "tools": [
+    "lookup_word",
+    "get_variant",
+    "get_lemma"
+  ]
+}

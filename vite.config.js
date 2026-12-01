@@ -1,0 +1,3 @@
+import {defineConfig} from 'vite';
+import {handleApi} from './server/learning.js';
+export default defineConfig({build:{outDir:'dist/client'},plugins:[{name:'malabrolt-api',configureServer(server){server.middlewares.use('/api/learn',async(req,res)=>{try{const response=await handleApi(new Request('http://localhost/api/learn'+(req.url.includes('?')?req.url.slice(req.url.indexOf('?')):''),{method:req.method}));res.writeHead(response.status,{'Content-Type':'application/json'});res.end(await response.text());}catch{res.writeHead(502,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Þjónusta ekki tiltæk'}));}});}}]});

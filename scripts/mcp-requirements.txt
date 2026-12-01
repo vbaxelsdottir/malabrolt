@@ -1,0 +1,3 @@
+mcp==1.30.0
+islenska==2.2.0
+icelandic-morphology-mcp @ git+https://github.com/mideind/icelandic-morphology-mcp.git@7277947405f7ffd90c0de3465a5d76fd73b84188
