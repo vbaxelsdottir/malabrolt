@@ -1,0 +1,409 @@
+{
+  "sentence": "Ég hef leitað alls staðar.",
+  "lemma": "leita",
+  "tokens": [
+    {
+      "word": "Ég",
+      "lemma": "ég",
+      "features": {
+        "fall": "nefnifall",
+        "orðflokkur": "fornafn",
+        "persóna": "1. persóna",
+        "tala": "eintala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "hef",
+      "lemma": "hafa",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "1. persóna",
+        "tala": "eintala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "leitað",
+      "lemma": "leita",
+      "features": {
+        "fall": "nefnifall",
+        "háttur": "lýsingarháttur þátíðar",
+        "kyn": "hvorugkyn",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": "alls",
+      "lemma": "allur",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "óákveðið fornafn"
+      }
+    },
+    {
+      "word": "staðar",
+      "lemma": "staður",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "leita",
+    "guid": "52be3ef08a13c6e59b01c68baf64b064",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "leitaði leitað sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "leita"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "leita"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "leitar"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "leitar"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "leitum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "leitið"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "leita"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "leitaði"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "leitaðir"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "leitaði"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "leituðum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "leituðuð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "leituðu"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "leiti"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "leitir"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "leiti"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "leitum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "leitið"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "leiti"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "leitaði"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "leitaðir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "leitaði"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "leituðum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "leituðuð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "leituðu"
+      },
+      {
+        "g": "MM-NH",
+        "b": "leitast"
+      },
+      {
+        "g": "MM-FH-NT-1P-ET",
+        "b": "leitast"
+      },
+      {
+        "g": "MM-FH-NT-2P-ET",
+        "b": "leitast"
+      },
+      {
+        "g": "MM-FH-NT-3P-ET",
+        "b": "leitast"
+      },
+      {
+        "g": "MM-FH-NT-1P-FT",
+        "b": "leitumst"
+      },
+      {
+        "g": "MM-FH-NT-2P-FT",
+        "b": "leitist"
+      },
+      {
+        "g": "MM-FH-NT-3P-FT",
+        "b": "leitast"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-ET",
+        "b": "leitaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-ET",
+        "b": "leitaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-ET",
+        "b": "leitaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-FT",
+        "b": "leituðumst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-FT",
+        "b": "leituðust"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-FT",
+        "b": "leituðust"
+      },
+      {
+        "g": "MM-VH-NT-1P-ET",
+        "b": "leitist"
+      },
+      {
+        "g": "MM-VH-NT-2P-ET",
+        "b": "leitist"
+      },
+      {
+        "g": "MM-VH-NT-3P-ET",
+        "b": "leitist"
+      },
+      {
+        "g": "MM-VH-NT-1P-FT",
+        "b": "leitumst"
+      },
+      {
+        "g": "MM-VH-NT-2P-FT",
+        "b": "leitist"
+      },
+      {
+        "g": "MM-VH-NT-3P-FT",
+        "b": "leitist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-ET",
+        "b": "leitaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-ET",
+        "b": "leitaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-ET",
+        "b": "leitaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-FT",
+        "b": "leituðumst"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-FT",
+        "b": "leituðust"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-FT",
+        "b": "leituðust"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "leita"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "leitaðu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "leitið"
+      },
+      {
+        "g": "LHNT",
+        "b": "leitandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "leitað"
+      },
+      {
+        "g": "MM-SAGNB",
+        "b": "leitast"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFET",
+        "b": "leitaður"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFET",
+        "b": "leitaðan"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFET",
+        "b": "leituðum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFET",
+        "b": "leitaðs"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFFT",
+        "b": "leitaðir"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFFT",
+        "b": "leitaða"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFFT",
+        "b": "leituðum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFFT",
+        "b": "leitaðra"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFET",
+        "b": "leituð"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFET",
+        "b": "leitaða"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFET",
+        "b": "leitaðri"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFET",
+        "b": "leitaðrar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFFT",
+        "b": "leitaðar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFFT",
+        "b": "leitaðar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFFT",
+        "b": "leituðum"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFFT",
+        "b": "leitaðra"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFET",
+        "b": "leitað"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFET",
+        "b": "leitað"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFET",
+        "b": "leituðu"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFET",
+        "b": "leitaðs"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFFT",
+        "b": "leituð"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFFT",
+        "b": "leituð"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFFT",
+        "b": "leituðum"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFFT",
+        "b": "leitaðra"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:59:42.336Z",
+  "snapshot": true
+}

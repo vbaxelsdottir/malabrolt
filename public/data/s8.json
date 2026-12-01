@@ -1,0 +1,151 @@
+{
+  "sentence": "Við eigum sams konar peysur.",
+  "lemma": "peysa",
+  "tokens": [
+    {
+      "word": "Við",
+      "lemma": "ég",
+      "features": {
+        "fall": "nefnifall",
+        "orðflokkur": "fornafn",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "eigum",
+      "lemma": "eiga",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "sams",
+      "lemma": "samur",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "óákveðið ábendingarfornafn"
+      }
+    },
+    {
+      "word": "konar",
+      "lemma": "konar",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": "peysur",
+      "lemma": "peysa",
+      "features": {
+        "fall": "þolfall",
+        "kyn": "kvenkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "fleirtala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "peysa",
+    "guid": "06668d941677b3b16d375f1547d893f7",
+    "ofl_heiti": "nafnorð",
+    "ofl": "no",
+    "kyn": "kvk",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "kvenkynsnafnorð. Einnig ritað peisa.",
+    "bmyndir": [
+      {
+        "g": "NFET",
+        "b": "peysa"
+      },
+      {
+        "g": "NFETgr",
+        "b": "peysan"
+      },
+      {
+        "g": "ÞFET",
+        "b": "peysu"
+      },
+      {
+        "g": "ÞFETgr",
+        "b": "peysuna"
+      },
+      {
+        "g": "ÞGFET",
+        "b": "peysu"
+      },
+      {
+        "g": "ÞGFETgr",
+        "b": "peysunni"
+      },
+      {
+        "g": "EFET",
+        "b": "peysu"
+      },
+      {
+        "g": "EFETgr",
+        "b": "peysunnar"
+      },
+      {
+        "g": "NFFT",
+        "b": "peysur"
+      },
+      {
+        "g": "NFFTgr",
+        "b": "peysurnar"
+      },
+      {
+        "g": "ÞFFT",
+        "b": "peysur"
+      },
+      {
+        "g": "ÞFFTgr",
+        "b": "peysurnar"
+      },
+      {
+        "g": "ÞGFFT",
+        "b": "peysum"
+      },
+      {
+        "g": "ÞGFFTgr",
+        "b": "peysunum"
+      },
+      {
+        "g": "EFFT",
+        "b": "peysa"
+      },
+      {
+        "g": "EFFTgr",
+        "b": "peysanna"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:59:47.876Z",
+  "snapshot": true
+}

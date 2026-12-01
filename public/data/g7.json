@@ -1,0 +1,314 @@
+{
+  "sentence": "Við hlökkum til jólanna.",
+  "lemma": "hlakka",
+  "tokens": [
+    {
+      "word": "Við",
+      "lemma": "ég",
+      "features": {
+        "fall": "nefnifall",
+        "orðflokkur": "fornafn",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "hlökkum",
+      "lemma": "hlakka",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "til",
+      "lemma": "til",
+      "features": {
+        "fallstjórn": "stýrir falli",
+        "orðflokkur": "atviksorð"
+      }
+    },
+    {
+      "word": "jólanna",
+      "lemma": "jól",
+      "features": {
+        "fall": "eignarfall",
+        "greinir": "með viðskeyttum greini",
+        "kyn": "hvorugkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "fleirtala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "hlakka",
+    "guid": "5d24d96dcf654c6a26af53ab57a4c8a0",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "hlakkaði hlakkað sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "hlakka"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "hlakka"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "hlakkar"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "hlakkar"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "hlökkum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "hlakkið"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "hlakka"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "hlakkaði"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "hlakkaðir"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "hlakkaði"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "hlökkuðum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "hlökkuðuð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "hlökkuðu"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "hlakki"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "hlakkir"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "hlakki"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "hlökkum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "hlakkið"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "hlakki"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "hlakkaði"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "hlakkaðir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "hlakkaði"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "hlökkuðum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "hlökkuðuð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "hlökkuðu"
+      },
+      {
+        "g": "MM-NH",
+        "b": "hlakkast"
+      },
+      {
+        "g": "MM-FH-NT-1P-ET",
+        "b": "hlakkast"
+      },
+      {
+        "g": "MM-FH-NT-2P-ET",
+        "b": "hlakkast"
+      },
+      {
+        "g": "MM-FH-NT-3P-ET",
+        "b": "hlakkast"
+      },
+      {
+        "g": "MM-FH-NT-1P-FT",
+        "b": "hlökkumst"
+      },
+      {
+        "g": "MM-FH-NT-2P-FT",
+        "b": "hlakkist"
+      },
+      {
+        "g": "MM-FH-NT-3P-FT",
+        "b": "hlakkast"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-ET",
+        "b": "hlakkaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-ET",
+        "b": "hlakkaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-ET",
+        "b": "hlakkaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-FT",
+        "b": "hlökkuðumst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-FT",
+        "b": "hlökkuðust"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-FT",
+        "b": "hlökkuðust"
+      },
+      {
+        "g": "MM-VH-NT-1P-ET",
+        "b": "hlakkist"
+      },
+      {
+        "g": "MM-VH-NT-2P-ET",
+        "b": "hlakkist"
+      },
+      {
+        "g": "MM-VH-NT-3P-ET",
+        "b": "hlakkist"
+      },
+      {
+        "g": "MM-VH-NT-1P-FT",
+        "b": "hlökkumst"
+      },
+      {
+        "g": "MM-VH-NT-2P-FT",
+        "b": "hlakkist"
+      },
+      {
+        "g": "MM-VH-NT-3P-FT",
+        "b": "hlakkist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-ET",
+        "b": "hlakkaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-ET",
+        "b": "hlakkaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-ET",
+        "b": "hlakkaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-FT",
+        "b": "hlökkuðumst"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-FT",
+        "b": "hlökkuðust"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-FT",
+        "b": "hlökkuðust"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "hlakka"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "hlakkaðu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "hlakkið"
+      },
+      {
+        "g": "LHNT",
+        "b": "hlakkandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "hlakkað"
+      },
+      {
+        "g": "MM-SAGNB",
+        "b": "hlakkast"
+      },
+      {
+        "g": "OP-það-GM-FH-ÞT-3P-ET",
+        "b": "hlakkaði"
+      },
+      {
+        "g": "OP-það-GM-FH-NT-3P-ET",
+        "b": "hlakkar"
+      },
+      {
+        "g": "OP-það-GM-VH-NT-3P-ET",
+        "b": "hlakki"
+      },
+      {
+        "g": "OP-það-GM-VH-ÞT-3P-ET",
+        "b": "hlakkaði"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T18:00:00.300Z",
+  "snapshot": true
+}

@@ -1,0 +1,201 @@
+{
+  "sentence": "Mig vantar nýja skó.",
+  "lemma": "vanta",
+  "tokens": [
+    {
+      "word": "Mig",
+      "lemma": "ég",
+      "features": {
+        "fall": "þolfall",
+        "orðflokkur": "fornafn",
+        "persóna": "1. persóna",
+        "tala": "eintala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "vantar",
+      "lemma": "vanta",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "nýja",
+      "lemma": "nýr",
+      "features": {
+        "beyging": "sterk beyging",
+        "fall": "þolfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "lýsingarorð",
+        "stig": "frumstig",
+        "tala": "fleirtala"
+      }
+    },
+    {
+      "word": "skó",
+      "lemma": "skór",
+      "features": {
+        "fall": "þolfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "fleirtala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "vanta",
+    "guid": "0206154fca78fbf2dbe4e4d6e88f2713",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "vantaði vantað,\r\nsagnorð, ópersónulegt",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "vanta"
+      },
+      {
+        "g": "LHNT",
+        "b": "vantandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "vantað"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-NT-1P-ET",
+        "b": "vantar"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-NT-2P-ET",
+        "b": "vantar"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-NT-3P-ET",
+        "b": "vantar"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-NT-1P-FT",
+        "b": "vantar"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-NT-2P-FT",
+        "b": "vantar"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-NT-3P-FT",
+        "b": "vantar"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-ÞT-1P-ET",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-ÞT-2P-ET",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-ÞT-3P-ET",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-ÞT-1P-FT",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-ÞT-2P-FT",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-FH-ÞT-3P-FT",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-NT-1P-ET",
+        "b": "vanti"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-NT-2P-ET",
+        "b": "vanti"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-NT-3P-ET",
+        "b": "vanti"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-NT-1P-FT",
+        "b": "vanti"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-NT-2P-FT",
+        "b": "vanti"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-NT-3P-FT",
+        "b": "vanti"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-ÞT-1P-ET",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-ÞT-2P-ET",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-ÞT-3P-ET",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-ÞT-1P-FT",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-ÞT-2P-FT",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-ÞF-GM-VH-ÞT-3P-FT",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-það-GM-FH-ÞT-3P-ET",
+        "b": "vantaði"
+      },
+      {
+        "g": "OP-það-GM-FH-NT-3P-ET",
+        "b": "vantar"
+      },
+      {
+        "g": "OP-það-GM-VH-NT-3P-ET",
+        "b": "vanti"
+      },
+      {
+        "g": "OP-það-GM-VH-ÞT-3P-ET",
+        "b": "vantaði"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:59:58.936Z",
+  "snapshot": true
+}

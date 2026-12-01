@@ -1,0 +1,519 @@
+{
+  "sentence": "Þetta gengur engan veginn.",
+  "lemma": "ganga",
+  "tokens": [
+    {
+      "word": "Þetta",
+      "lemma": "þessi",
+      "features": {
+        "fall": "nefnifall",
+        "kyn": "hvorugkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "ábendingarfornafn"
+      }
+    },
+    {
+      "word": "gengur",
+      "lemma": "ganga",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "engan",
+      "lemma": "enginn",
+      "features": {
+        "fall": "þolfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "óákveðið fornafn"
+      }
+    },
+    {
+      "word": "veginn",
+      "lemma": "vegur",
+      "features": {
+        "fall": "þolfall",
+        "greinir": "með viðskeyttum greini",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "ganga",
+    "guid": "d321bfdac6d86f26cc7720a512d12fdb",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "gekk gengum gengið sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "ganga"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "geng"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "gengur"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "gengur"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "göngum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "gangið"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "ganga"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "gekk"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "gekkst"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "gekk"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "gengum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "genguð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "gengu"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "gangi"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "gangir"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "gangi"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "göngum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "gangið"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "gangi"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "gengi"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "gengir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "gengi"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "gengjum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "gengjuð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "gengju"
+      },
+      {
+        "g": "MM-NH",
+        "b": "gangast"
+      },
+      {
+        "g": "MM-FH-NT-1P-ET",
+        "b": "gengst"
+      },
+      {
+        "g": "MM-FH-NT-2P-ET",
+        "b": "gengst"
+      },
+      {
+        "g": "MM-FH-NT-3P-ET",
+        "b": "gengst"
+      },
+      {
+        "g": "MM-FH-NT-1P-FT",
+        "b": "göngumst"
+      },
+      {
+        "g": "MM-FH-NT-2P-FT",
+        "b": "gangist"
+      },
+      {
+        "g": "MM-FH-NT-3P-FT",
+        "b": "gangast"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-ET",
+        "b": "gekkst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-ET",
+        "b": "gekkst"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-ET",
+        "b": "gekkst"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-FT",
+        "b": "gengumst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-FT",
+        "b": "gengust"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-FT",
+        "b": "gengust"
+      },
+      {
+        "g": "MM-VH-NT-1P-ET",
+        "b": "gangist"
+      },
+      {
+        "g": "MM-VH-NT-2P-ET",
+        "b": "gangist"
+      },
+      {
+        "g": "MM-VH-NT-3P-ET",
+        "b": "gangist"
+      },
+      {
+        "g": "MM-VH-NT-1P-FT",
+        "b": "göngumst"
+      },
+      {
+        "g": "MM-VH-NT-2P-FT",
+        "b": "gangist"
+      },
+      {
+        "g": "MM-VH-NT-3P-FT",
+        "b": "gangist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-ET",
+        "b": "gengist"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-ET",
+        "b": "gengist"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-ET",
+        "b": "gengist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-FT",
+        "b": "gengjumst"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-FT",
+        "b": "gengjust"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-FT",
+        "b": "gengjust"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "gakk"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "gakktu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "gangið"
+      },
+      {
+        "g": "MM-BH-ET",
+        "b": "gangstu"
+      },
+      {
+        "g": "MM-BH-FT",
+        "b": "gangist"
+      },
+      {
+        "g": "LHNT",
+        "b": "gangandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "gengið"
+      },
+      {
+        "g": "MM-SAGNB",
+        "b": "gengist"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFET",
+        "b": "genginn"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFET",
+        "b": "genginn"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFET",
+        "b": "gengnum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFET",
+        "b": "gengins"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFFT",
+        "b": "gengnir"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFFT",
+        "b": "gengna"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFFT",
+        "b": "gengnum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFFT",
+        "b": "genginna"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFET",
+        "b": "gengin"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFET",
+        "b": "gengna"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFET",
+        "b": "genginni"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFET",
+        "b": "genginnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFFT",
+        "b": "gengnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFFT",
+        "b": "gengnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFFT",
+        "b": "gengnum"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFFT",
+        "b": "genginna"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFET",
+        "b": "gengið"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFET",
+        "b": "gengið"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFET",
+        "b": "gengnu"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFET",
+        "b": "gengins"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFFT",
+        "b": "gengin"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFFT",
+        "b": "gengin"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFFT",
+        "b": "gengnum"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFFT",
+        "b": "genginna"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-1P-ET",
+        "b": "gengur"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-1P-FT",
+        "b": "gengur"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-2P-ET",
+        "b": "gengur"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-2P-FT",
+        "b": "gengur"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-3P-ET",
+        "b": "gengur"
+      },
+      {
+        "g": "OP-það-GM-FH-NT-3P-ET",
+        "b": "gengur"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-3P-FT",
+        "b": "gengur"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-1P-ET",
+        "b": "gekk"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-1P-FT",
+        "b": "gekk"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-2P-ET",
+        "b": "gekk"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-2P-FT",
+        "b": "gekk"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-3P-ET",
+        "b": "gekk"
+      },
+      {
+        "g": "OP-það-GM-FH-ÞT-3P-ET",
+        "b": "gekk"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-3P-FT",
+        "b": "gekk"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-1P-ET",
+        "b": "gangi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-1P-FT",
+        "b": "gangi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-2P-ET",
+        "b": "gangi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-2P-FT",
+        "b": "gangi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-3P-ET",
+        "b": "gangi"
+      },
+      {
+        "g": "OP-það-GM-VH-NT-3P-ET",
+        "b": "gangi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-3P-FT",
+        "b": "gangi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-1P-ET",
+        "b": "gengi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-1P-FT",
+        "b": "gengi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-2P-ET",
+        "b": "gengi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-2P-FT",
+        "b": "gengi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-3P-ET",
+        "b": "gengi"
+      },
+      {
+        "g": "OP-það-GM-VH-ÞT-3P-ET",
+        "b": "gengi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-3P-FT",
+        "b": "gengi"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:59:40.729Z",
+  "snapshot": true
+}

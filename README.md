@@ -1,6 +1,6 @@
 # Málabrölt
 
-Icelandic hangman and grammar quiz, React + Vite, with live language analysis and inflections.
+Icelandic hangman and grammar quiz, React + Vite, with language analysis and inflections from two APIs. The GitHub Pages version uses saved API responses fetched during the build.
 
 ## Run in VS Code
 
@@ -52,3 +52,15 @@ python3 -m venv .venv
 This launches Miðeind's MCP server over stdio, initializes it, lists tools and calls four checks. The runtime was pinned because the server's FastMCP imports are incompatible with MCP SDK 2.x. It is not installed in or required by visitors' browsers.
 
 The Sites skill was read and applied during local development, verification and publication. Submission remains the student's responsibility.
+
+## GitHub Pages
+
+Repository: https://github.com/vbaxelsdottir/malabrolt
+
+Published URL (after a successful deployment): https://vbaxelsdottir.github.io/malabrolt/
+
+In Settings → Pages, select **GitHub Actions** as the source. The workflow runs on pushes to main and can also be started manually from Actions.
+
+`npm run build:pages` fetches both APIs for all 20 questions and builds `dist/client` with base `/malabrolt/`. The browser reads `data/{id}.json`; it does not call the APIs live. Each response retains its actual fetch time and attribution. If an API is unavailable, the build uses the committed last successful response; if none exists, it fails instead of publishing incomplete data. No daily schedule is configured.
+
+To preview the Pages build: `npx vite preview --base /malabrolt/`, then open the printed URL with `/malabrolt/`.

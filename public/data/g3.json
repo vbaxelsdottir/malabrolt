@@ -1,0 +1,554 @@
+{
+  "sentence": "Fyrst að þú ert hér, getum við byrjað.",
+  "lemma": "byrja",
+  "tokens": [
+    {
+      "word": "Fyrst",
+      "lemma": "snemmt",
+      "features": {
+        "fallstjórn": "stýrir ekki falli",
+        "orðflokkur": "atviksorð",
+        "stig": "efstastig"
+      }
+    },
+    {
+      "word": "að",
+      "lemma": "að",
+      "features": {
+        "orðflokkur": "samtenging"
+      }
+    },
+    {
+      "word": "þú",
+      "lemma": "þú",
+      "features": {
+        "fall": "nefnifall",
+        "orðflokkur": "fornafn",
+        "persóna": "2. persóna",
+        "tala": "eintala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "ert",
+      "lemma": "vera",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "2. persóna",
+        "tala": "eintala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "hér",
+      "lemma": "hér",
+      "features": {
+        "fallstjórn": "stýrir ekki falli",
+        "orðflokkur": "atviksorð"
+      }
+    },
+    {
+      "word": ",",
+      "lemma": ",",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "komma"
+      }
+    },
+    {
+      "word": "getum",
+      "lemma": "geta",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "við",
+      "lemma": "ég",
+      "features": {
+        "fall": "nefnifall",
+        "orðflokkur": "fornafn",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "byrjað",
+      "lemma": "byrja",
+      "features": {
+        "fall": "nefnifall",
+        "háttur": "lýsingarháttur þátíðar",
+        "kyn": "hvorugkyn",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "byrja",
+    "guid": "b6ac87656f14d8cd95acd16907136c13",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "byrjaði byrjað sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "byrja"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "byrja"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "byrjar"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "byrjar"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "byrjum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "byrjið"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "byrja"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "byrjaðir"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "byrjuðum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "byrjuðuð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "byrjuðu"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "byrji"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "byrjir"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "byrji"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "byrjum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "byrjið"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "byrji"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "byrjaðir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "byrjuðum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "byrjuðuð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "byrjuðu"
+      },
+      {
+        "g": "MM-NH",
+        "b": "byrjast"
+      },
+      {
+        "g": "MM-FH-NT-1P-ET",
+        "b": "byrjast"
+      },
+      {
+        "g": "MM-FH-NT-2P-ET",
+        "b": "byrjast"
+      },
+      {
+        "g": "MM-FH-NT-3P-ET",
+        "b": "byrjast"
+      },
+      {
+        "g": "MM-FH-NT-1P-FT",
+        "b": "byrjumst"
+      },
+      {
+        "g": "MM-FH-NT-2P-FT",
+        "b": "byrjist"
+      },
+      {
+        "g": "MM-FH-NT-3P-FT",
+        "b": "byrjast"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-ET",
+        "b": "byrjaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-ET",
+        "b": "byrjaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-ET",
+        "b": "byrjaðist"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-FT",
+        "b": "byrjuðumst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-FT",
+        "b": "byrjuðust"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-FT",
+        "b": "byrjuðust"
+      },
+      {
+        "g": "MM-VH-NT-1P-ET",
+        "b": "byrjist"
+      },
+      {
+        "g": "MM-VH-NT-2P-ET",
+        "b": "byrjist"
+      },
+      {
+        "g": "MM-VH-NT-3P-ET",
+        "b": "byrjist"
+      },
+      {
+        "g": "MM-VH-NT-1P-FT",
+        "b": "byrjumst"
+      },
+      {
+        "g": "MM-VH-NT-2P-FT",
+        "b": "byrjist"
+      },
+      {
+        "g": "MM-VH-NT-3P-FT",
+        "b": "byrjist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-ET",
+        "b": "byrjaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-ET",
+        "b": "byrjaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-ET",
+        "b": "byrjaðist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-FT",
+        "b": "byrjuðumst"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-FT",
+        "b": "byrjuðust"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-FT",
+        "b": "byrjuðust"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "byrja"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "byrjaðu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "byrjið"
+      },
+      {
+        "g": "LHNT",
+        "b": "byrjandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "byrjað"
+      },
+      {
+        "g": "MM-SAGNB",
+        "b": "byrjast"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFET",
+        "b": "byrjaður"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFET",
+        "b": "byrjaðan"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFET",
+        "b": "byrjuðum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFET",
+        "b": "byrjaðs"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFFT",
+        "b": "byrjaðir"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFFT",
+        "b": "byrjaða"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFFT",
+        "b": "byrjuðum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFFT",
+        "b": "byrjaðra"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFET",
+        "b": "byrjuð"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFET",
+        "b": "byrjaða"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFET",
+        "b": "byrjaðri"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFET",
+        "b": "byrjaðrar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFFT",
+        "b": "byrjaðar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFFT",
+        "b": "byrjaðar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFFT",
+        "b": "byrjuðum"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFFT",
+        "b": "byrjaðra"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFET",
+        "b": "byrjað"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFET",
+        "b": "byrjað"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFET",
+        "b": "byrjuðu"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFET",
+        "b": "byrjaðs"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFFT",
+        "b": "byrjuð"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFFT",
+        "b": "byrjuð"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFFT",
+        "b": "byrjuðum"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFFT",
+        "b": "byrjaðra"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-1P-ET",
+        "b": "byrjar"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-2P-ET",
+        "b": "byrjar"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-3P-ET",
+        "b": "byrjar"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-1P-FT",
+        "b": "byrjar"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-2P-FT",
+        "b": "byrjar"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-3P-FT",
+        "b": "byrjar"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-1P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-2P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-3P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-1P-FT",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-2P-FT",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-3P-FT",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-1P-ET",
+        "b": "byrji"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-2P-ET",
+        "b": "byrji"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-3P-ET",
+        "b": "byrji"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-1P-FT",
+        "b": "byrji"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-2P-FT",
+        "b": "byrji"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-3P-FT",
+        "b": "byrji"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-1P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-2P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-3P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-1P-FT",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-2P-FT",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-3P-FT",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-það-GM-FH-ÞT-3P-ET",
+        "b": "byrjaði"
+      },
+      {
+        "g": "OP-það-GM-FH-NT-3P-ET",
+        "b": "byrjar"
+      },
+      {
+        "g": "OP-það-GM-VH-NT-3P-ET",
+        "b": "byrji"
+      },
+      {
+        "g": "OP-það-GM-VH-ÞT-3P-ET",
+        "b": "byrjaði"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:59:54.732Z",
+  "snapshot": true
+}

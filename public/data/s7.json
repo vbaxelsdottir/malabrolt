@@ -1,0 +1,184 @@
+{
+  "sentence": "Þetta er eins konar leikur.",
+  "lemma": "leikur",
+  "tokens": [
+    {
+      "word": "Þetta",
+      "lemma": "þessi",
+      "features": {
+        "fall": "nefnifall",
+        "kyn": "hvorugkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "ábendingarfornafn"
+      }
+    },
+    {
+      "word": "er",
+      "lemma": "vera",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "eins",
+      "lemma": "einn",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "óákveðið fornafn"
+      }
+    },
+    {
+      "word": "konar",
+      "lemma": "konar",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": "leikur",
+      "lemma": "leikur",
+      "features": {
+        "fall": "nefnifall",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "leikur",
+    "guid": "356849987b010e6bd46275ad11ccee73",
+    "ofl_heiti": "nafnorð",
+    "ofl": "no",
+    "kyn": "kk",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "karlkynsnafnorð",
+    "bmyndir": [
+      {
+        "g": "NFET",
+        "b": "leikur"
+      },
+      {
+        "g": "NFETgr",
+        "b": "leikurinn"
+      },
+      {
+        "g": "ÞFET",
+        "b": "leik"
+      },
+      {
+        "g": "ÞFETgr",
+        "b": "leikinn"
+      },
+      {
+        "g": "ÞGFET",
+        "b": "leik"
+      },
+      {
+        "g": "ÞGFETgr",
+        "b": "leiknum"
+      },
+      {
+        "g": "EFET",
+        "b": "leiks"
+      },
+      {
+        "g": "EFETgr",
+        "b": "leiksins"
+      },
+      {
+        "g": "NFFT",
+        "b": "leikir"
+      },
+      {
+        "g": "NFFT2",
+        "b": "leikar"
+      },
+      {
+        "g": "NFFTgr",
+        "b": "leikirnir"
+      },
+      {
+        "g": "NFFTgr2",
+        "b": "leikarnir"
+      },
+      {
+        "g": "ÞFFT",
+        "b": "leiki"
+      },
+      {
+        "g": "ÞFFT2",
+        "b": "leika"
+      },
+      {
+        "g": "ÞFFTgr",
+        "b": "leikina"
+      },
+      {
+        "g": "ÞFFTgr2",
+        "b": "leikana"
+      },
+      {
+        "g": "ÞGFFT",
+        "b": "leikjum"
+      },
+      {
+        "g": "ÞGFFT2",
+        "b": "leikum"
+      },
+      {
+        "g": "ÞGFFTgr",
+        "b": "leikjunum"
+      },
+      {
+        "g": "ÞGFFTgr2",
+        "b": "leikunum"
+      },
+      {
+        "g": "EFFT",
+        "b": "leikja"
+      },
+      {
+        "g": "EFFT2",
+        "b": "leika"
+      },
+      {
+        "g": "EFFTgr",
+        "b": "leikjanna"
+      },
+      {
+        "g": "EFFTgr2",
+        "b": "leikanna"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:59:46.511Z",
+  "snapshot": true
+}

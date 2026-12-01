@@ -1,0 +1,213 @@
+{
+  "sentence": "Ég var hins vegar ósammála.",
+  "lemma": "vera",
+  "tokens": [
+    {
+      "word": "Ég",
+      "lemma": "ég",
+      "features": {
+        "fall": "nefnifall",
+        "orðflokkur": "fornafn",
+        "persóna": "1. persóna",
+        "tala": "eintala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "var",
+      "lemma": "vera",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "1. persóna",
+        "tala": "eintala",
+        "tíð": "þátíð"
+      }
+    },
+    {
+      "word": "hins",
+      "lemma": "hinn",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "ábendingarfornafn"
+      }
+    },
+    {
+      "word": "vegar",
+      "lemma": "vegur",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": "ósammála",
+      "lemma": "ósammála",
+      "features": {
+        "beyging": "óbeygt",
+        "fall": "nefnifall",
+        "kyn": "karlkyn",
+        "orðflokkur": "lýsingarorð",
+        "stig": "frumstig",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "vera",
+    "guid": "3c7c050a5f1de59467e9a10ec2b889fa",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "var vorum verið, sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "vera"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "er"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "ert"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "er"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "erum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "eruð"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "eru"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "var"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "varst"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "var"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "vorum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "voruð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "voru"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "sé"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "sért"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "sé"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "séum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "séuð"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "séu"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "væri"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "værir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "væri"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "værum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "væruð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "væru"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "ver"
+      },
+      {
+        "g": "GM-BH-ST2",
+        "b": "vert"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "vertu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "verið"
+      },
+      {
+        "g": "LHNT",
+        "b": "verandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "verið"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:59:50.629Z",
+  "snapshot": true
+}

@@ -1,0 +1,406 @@
+{
+  "sentence": "Við skulum hittast annars staðar.",
+  "lemma": "hitta",
+  "tokens": [
+    {
+      "word": "Við",
+      "lemma": "ég",
+      "features": {
+        "fall": "nefnifall",
+        "orðflokkur": "fornafn",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "skulum",
+      "lemma": "skulu",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "hittast",
+      "lemma": "hitta",
+      "features": {
+        "háttur": "nafnháttur",
+        "mynd": "miðmynd",
+        "orðflokkur": "sagnorð"
+      }
+    },
+    {
+      "word": "annars",
+      "lemma": "annar",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "fornafn",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "undirflokkur": "óákveðið fornafn"
+      }
+    },
+    {
+      "word": "staðar",
+      "lemma": "staður",
+      "features": {
+        "fall": "eignarfall",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "hitta",
+    "guid": "6bc99960af3ed00db5902c0dcf2f2a32",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "hitti hitt sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "hitta"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "hitti"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "hittir"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "hittir"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "hittum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "hittið"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "hitta"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "hitti"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "hittir"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "hitti"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "hittum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "hittuð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "hittu"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "hitti"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "hittir"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "hitti"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "hittum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "hittið"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "hitti"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "hitti"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "hittir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "hitti"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "hittum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "hittuð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "hittu"
+      },
+      {
+        "g": "MM-NH",
+        "b": "hittast"
+      },
+      {
+        "g": "MM-FH-NT-1P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-FH-NT-2P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-FH-NT-3P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-FH-NT-1P-FT",
+        "b": "hittumst"
+      },
+      {
+        "g": "MM-FH-NT-2P-FT",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-FH-NT-3P-FT",
+        "b": "hittast"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-FT",
+        "b": "hittumst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-FT",
+        "b": "hittust"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-FT",
+        "b": "hittust"
+      },
+      {
+        "g": "MM-VH-NT-1P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-VH-NT-2P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-VH-NT-3P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-VH-NT-1P-FT",
+        "b": "hittumst"
+      },
+      {
+        "g": "MM-VH-NT-2P-FT",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-VH-NT-3P-FT",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-ET",
+        "b": "hittist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-FT",
+        "b": "hittumst"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-FT",
+        "b": "hittust"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-FT",
+        "b": "hittust"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "hitt"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "hittu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "hittið"
+      },
+      {
+        "g": "LHNT",
+        "b": "hittandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "hitt"
+      },
+      {
+        "g": "MM-SAGNB",
+        "b": "hist"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFET",
+        "b": "hittur"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFET",
+        "b": "hittan"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFET",
+        "b": "hittum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFET",
+        "b": "hitts"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFFT",
+        "b": "hittir"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFFT",
+        "b": "hitta"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFFT",
+        "b": "hittum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFFT",
+        "b": "hittra"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFET",
+        "b": "hitt"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFET",
+        "b": "hitta"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFET",
+        "b": "hittri"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFET",
+        "b": "hittrar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFFT",
+        "b": "hittar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFFT",
+        "b": "hittar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFFT",
+        "b": "hittum"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFFT",
+        "b": "hittra"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFET",
+        "b": "hitt"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFET",
+        "b": "hitt"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFET",
+        "b": "hittu"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFET",
+        "b": "hitts"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFFT",
+        "b": "hitt"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFFT",
+        "b": "hitt"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFFT",
+        "b": "hittum"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFFT",
+        "b": "hittra"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T17:59:43.746Z",
+  "snapshot": true
+}

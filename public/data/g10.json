@@ -1,0 +1,290 @@
+{
+  "sentence": "Myndin hangir á veggnum.",
+  "lemma": "hanga",
+  "tokens": [
+    {
+      "word": "Myndin",
+      "lemma": "mynd",
+      "features": {
+        "fall": "nefnifall",
+        "greinir": "með viðskeyttum greini",
+        "kyn": "kvenkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": "hangir",
+      "lemma": "hanga",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "á",
+      "lemma": "á",
+      "features": {
+        "fallstjórn": "stýrir falli",
+        "orðflokkur": "atviksorð"
+      }
+    },
+    {
+      "word": "veggnum",
+      "lemma": "veggur",
+      "features": {
+        "fall": "þágufall",
+        "greinir": "með viðskeyttum greini",
+        "kyn": "karlkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "hanga",
+    "guid": "9151d451a76a25f117df366eb0293762",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "hékk héngum hangið sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "hanga"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "hangi"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "hangir"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "hangir"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "höngum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "hangið"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "hanga"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "hékk"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "hékkst"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "hékk"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "héngum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "hénguð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "héngu"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "hangi"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "hangir"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "hangi"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "höngum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "hangið"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "hangi"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "héngi"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "héngir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "héngi"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "héngjum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "héngjuð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "héngju"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "hang"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "hangtu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "hangið"
+      },
+      {
+        "g": "LHNT",
+        "b": "hangandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "hangið"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFET",
+        "b": "hanginn"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFET",
+        "b": "hanginn"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFET",
+        "b": "höngnum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFET",
+        "b": "hangins"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFFT",
+        "b": "hangnir"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFFT",
+        "b": "hangna"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFFT",
+        "b": "höngnum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFFT",
+        "b": "hanginna"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFET",
+        "b": "hangin"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFET",
+        "b": "hangna"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFET",
+        "b": "hanginni"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFET",
+        "b": "hanginnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFFT",
+        "b": "hangnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFFT",
+        "b": "hangnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFFT",
+        "b": "höngnum"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFFT",
+        "b": "hanginna"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFET",
+        "b": "hangið"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFET",
+        "b": "hangið"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFET",
+        "b": "höngnu"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFET",
+        "b": "hangins"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFFT",
+        "b": "hangin"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFFT",
+        "b": "hangin"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFFT",
+        "b": "höngnum"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFFT",
+        "b": "hanginna"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T18:00:04.392Z",
+  "snapshot": true
+}

@@ -1,0 +1,650 @@
+{
+  "sentence": "Fyrst að búðin er lokuð förum við heim.",
+  "lemma": "fara",
+  "tokens": [
+    {
+      "word": "Fyrst",
+      "lemma": "snemmt",
+      "features": {
+        "fallstjórn": "stýrir ekki falli",
+        "orðflokkur": "atviksorð",
+        "stig": "efstastig"
+      }
+    },
+    {
+      "word": "að",
+      "lemma": "að",
+      "features": {
+        "orðflokkur": "samtenging"
+      }
+    },
+    {
+      "word": "búðin",
+      "lemma": "búð",
+      "features": {
+        "fall": "nefnifall",
+        "greinir": "með viðskeyttum greini",
+        "kyn": "kvenkyn",
+        "orðflokkur": "nafnorð",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": "er",
+      "lemma": "vera",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "3. persóna",
+        "tala": "eintala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "lokuð",
+      "lemma": "lokaður",
+      "features": {
+        "beyging": "sterk beyging",
+        "fall": "nefnifall",
+        "kyn": "kvenkyn",
+        "orðflokkur": "lýsingarorð",
+        "stig": "frumstig",
+        "tala": "eintala"
+      }
+    },
+    {
+      "word": "förum",
+      "lemma": "fara",
+      "features": {
+        "háttur": "framsöguháttur",
+        "mynd": "germynd",
+        "orðflokkur": "sagnorð",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "tíð": "nútíð"
+      }
+    },
+    {
+      "word": "við",
+      "lemma": "ég",
+      "features": {
+        "fall": "nefnifall",
+        "orðflokkur": "fornafn",
+        "persóna": "1. persóna",
+        "tala": "fleirtala",
+        "undirflokkur": "persónufornafn"
+      }
+    },
+    {
+      "word": "heim",
+      "lemma": "heim",
+      "features": {
+        "fallstjórn": "stýrir ekki falli",
+        "orðflokkur": "atviksorð"
+      }
+    },
+    {
+      "word": ".",
+      "lemma": ".",
+      "features": {
+        "orðflokkur": "greinarmerki",
+        "undirflokkur": "lok setningar"
+      }
+    }
+  ],
+  "entry": {
+    "ord": "fara",
+    "guid": "4bba9698943088e3f70e5ee00084ae9a",
+    "ofl_heiti": "sagnorð",
+    "ofl": "so",
+    "kyn": "",
+    "hluti": "Almennt mál",
+    "hluti_id": "ALM",
+    "skyring": "fór fórum farið sagnorð",
+    "bmyndir": [
+      {
+        "g": "GM-NH",
+        "b": "fara"
+      },
+      {
+        "g": "GM-FH-NT-1P-ET",
+        "b": "fer"
+      },
+      {
+        "g": "GM-FH-NT-2P-ET",
+        "b": "ferð"
+      },
+      {
+        "g": "GM-FH-NT-3P-ET",
+        "b": "fer"
+      },
+      {
+        "g": "GM-FH-NT-1P-FT",
+        "b": "förum"
+      },
+      {
+        "g": "GM-FH-NT-2P-FT",
+        "b": "farið"
+      },
+      {
+        "g": "GM-FH-NT-3P-FT",
+        "b": "fara"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-ET",
+        "b": "fór"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-ET",
+        "b": "fórst"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-ET",
+        "b": "fór"
+      },
+      {
+        "g": "GM-FH-ÞT-1P-FT",
+        "b": "fórum"
+      },
+      {
+        "g": "GM-FH-ÞT-2P-FT",
+        "b": "fóruð"
+      },
+      {
+        "g": "GM-FH-ÞT-3P-FT",
+        "b": "fóru"
+      },
+      {
+        "g": "GM-VH-NT-1P-ET",
+        "b": "fari"
+      },
+      {
+        "g": "GM-VH-NT-2P-ET",
+        "b": "farir"
+      },
+      {
+        "g": "GM-VH-NT-3P-ET",
+        "b": "fari"
+      },
+      {
+        "g": "GM-VH-NT-1P-FT",
+        "b": "förum"
+      },
+      {
+        "g": "GM-VH-NT-2P-FT",
+        "b": "farið"
+      },
+      {
+        "g": "GM-VH-NT-3P-FT",
+        "b": "fari"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-ET",
+        "b": "færi"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-ET",
+        "b": "færir"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-ET",
+        "b": "færi"
+      },
+      {
+        "g": "GM-VH-ÞT-1P-FT",
+        "b": "færum"
+      },
+      {
+        "g": "GM-VH-ÞT-2P-FT",
+        "b": "færuð"
+      },
+      {
+        "g": "GM-VH-ÞT-3P-FT",
+        "b": "færu"
+      },
+      {
+        "g": "MM-NH",
+        "b": "farast"
+      },
+      {
+        "g": "MM-FH-NT-1P-ET",
+        "b": "ferst"
+      },
+      {
+        "g": "MM-FH-NT-2P-ET",
+        "b": "ferst"
+      },
+      {
+        "g": "MM-FH-NT-3P-ET",
+        "b": "ferst"
+      },
+      {
+        "g": "MM-FH-NT-1P-FT",
+        "b": "förumst"
+      },
+      {
+        "g": "MM-FH-NT-2P-FT",
+        "b": "farist"
+      },
+      {
+        "g": "MM-FH-NT-3P-FT",
+        "b": "farast"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-ET",
+        "b": "fórst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-ET",
+        "b": "fórst"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-ET",
+        "b": "fórst"
+      },
+      {
+        "g": "MM-FH-ÞT-1P-FT",
+        "b": "fórumst"
+      },
+      {
+        "g": "MM-FH-ÞT-2P-FT",
+        "b": "fórust"
+      },
+      {
+        "g": "MM-FH-ÞT-3P-FT",
+        "b": "fórust"
+      },
+      {
+        "g": "MM-VH-NT-1P-ET",
+        "b": "farist"
+      },
+      {
+        "g": "MM-VH-NT-2P-ET",
+        "b": "farist"
+      },
+      {
+        "g": "MM-VH-NT-3P-ET",
+        "b": "farist"
+      },
+      {
+        "g": "MM-VH-NT-1P-FT",
+        "b": "förumst"
+      },
+      {
+        "g": "MM-VH-NT-2P-FT",
+        "b": "farist"
+      },
+      {
+        "g": "MM-VH-NT-3P-FT",
+        "b": "farist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-ET",
+        "b": "færist"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-ET",
+        "b": "færist"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-ET",
+        "b": "færist"
+      },
+      {
+        "g": "MM-VH-ÞT-1P-FT",
+        "b": "færumst"
+      },
+      {
+        "g": "MM-VH-ÞT-2P-FT",
+        "b": "færust"
+      },
+      {
+        "g": "MM-VH-ÞT-3P-FT",
+        "b": "færust"
+      },
+      {
+        "g": "GM-BH-ST",
+        "b": "far"
+      },
+      {
+        "g": "GM-BH-ET",
+        "b": "farðu"
+      },
+      {
+        "g": "GM-BH-FT",
+        "b": "farið"
+      },
+      {
+        "g": "MM-BH-ET",
+        "b": "farstu"
+      },
+      {
+        "g": "MM-BH-FT",
+        "b": "farist"
+      },
+      {
+        "g": "LHNT",
+        "b": "farandi"
+      },
+      {
+        "g": "GM-SAGNB",
+        "b": "farið"
+      },
+      {
+        "g": "MM-SAGNB",
+        "b": "farist"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFET",
+        "b": "farinn"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFET",
+        "b": "farinn"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFET",
+        "b": "förnum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFET",
+        "b": "farins"
+      },
+      {
+        "g": "LHÞT-SB-KK-NFFT",
+        "b": "farnir"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞFFT",
+        "b": "farna"
+      },
+      {
+        "g": "LHÞT-SB-KK-ÞGFFT",
+        "b": "förnum"
+      },
+      {
+        "g": "LHÞT-SB-KK-EFFT",
+        "b": "farinna"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFET",
+        "b": "farin"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFET",
+        "b": "farna"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFET",
+        "b": "farinni"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFET",
+        "b": "farinnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-NFFT",
+        "b": "farnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞFFT",
+        "b": "farnar"
+      },
+      {
+        "g": "LHÞT-SB-KVK-ÞGFFT",
+        "b": "förnum"
+      },
+      {
+        "g": "LHÞT-SB-KVK-EFFT",
+        "b": "farinna"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFET",
+        "b": "farið"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFET",
+        "b": "farið"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFET",
+        "b": "förnu"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFET",
+        "b": "farins"
+      },
+      {
+        "g": "LHÞT-SB-HK-NFFT",
+        "b": "farin"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞFFT",
+        "b": "farin"
+      },
+      {
+        "g": "LHÞT-SB-HK-ÞGFFT",
+        "b": "förnum"
+      },
+      {
+        "g": "LHÞT-SB-HK-EFFT",
+        "b": "farinna"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-1P-ET",
+        "b": "fer"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-1P-FT",
+        "b": "fer"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-2P-ET",
+        "b": "fer"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-2P-FT",
+        "b": "fer"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-3P-ET",
+        "b": "fer"
+      },
+      {
+        "g": "OP-það-GM-FH-NT-3P-ET",
+        "b": "fer"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-NT-3P-FT",
+        "b": "fer"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-1P-ET",
+        "b": "fór"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-1P-FT",
+        "b": "fór"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-2P-ET",
+        "b": "fór"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-2P-FT",
+        "b": "fór"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-3P-ET",
+        "b": "fór"
+      },
+      {
+        "g": "OP-það-GM-FH-ÞT-3P-ET",
+        "b": "fór"
+      },
+      {
+        "g": "OP-ÞGF-GM-FH-ÞT-3P-FT",
+        "b": "fór"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-1P-ET",
+        "b": "fari"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-1P-FT",
+        "b": "fari"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-2P-ET",
+        "b": "fari"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-2P-FT",
+        "b": "fari"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-3P-ET",
+        "b": "fari"
+      },
+      {
+        "g": "OP-það-GM-VH-NT-3P-ET",
+        "b": "fari"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-NT-3P-FT",
+        "b": "fari"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-1P-ET",
+        "b": "færi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-1P-FT",
+        "b": "færi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-2P-ET",
+        "b": "færi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-2P-FT",
+        "b": "færi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-3P-ET",
+        "b": "færi"
+      },
+      {
+        "g": "OP-það-GM-VH-ÞT-3P-ET",
+        "b": "færi"
+      },
+      {
+        "g": "OP-ÞGF-GM-VH-ÞT-3P-FT",
+        "b": "færi"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-NT-1P-ET",
+        "b": "ferst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-NT-1P-FT",
+        "b": "ferst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-NT-2P-ET",
+        "b": "ferst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-NT-2P-FT",
+        "b": "ferst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-NT-3P-ET",
+        "b": "ferst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-NT-3P-FT",
+        "b": "ferst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-ÞT-1P-ET",
+        "b": "fórst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-ÞT-1P-FT",
+        "b": "fórst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-ÞT-2P-ET",
+        "b": "fórst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-ÞT-2P-FT",
+        "b": "fórst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-ÞT-3P-ET",
+        "b": "fórst"
+      },
+      {
+        "g": "OP-ÞGF-MM-FH-ÞT-3P-FT",
+        "b": "fórst"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-NT-1P-ET",
+        "b": "farist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-NT-1P-FT",
+        "b": "farist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-NT-2P-ET",
+        "b": "farist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-NT-2P-FT",
+        "b": "farist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-NT-3P-ET",
+        "b": "farist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-NT-3P-FT",
+        "b": "farist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-ÞT-1P-ET",
+        "b": "færist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-ÞT-1P-FT",
+        "b": "færist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-ÞT-2P-ET",
+        "b": "færist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-ÞT-2P-FT",
+        "b": "færist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-ÞT-3P-ET",
+        "b": "færist"
+      },
+      {
+        "g": "OP-ÞGF-MM-VH-ÞT-3P-FT",
+        "b": "færist"
+      }
+    ]
+  },
+  "status": {
+    "analysis": "ok",
+    "inflection": "ok"
+  },
+  "fetchedAt": "2026-12-01T18:00:03.035Z",
+  "snapshot": true
+}
